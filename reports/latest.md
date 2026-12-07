@@ -1,13 +1,13 @@
 # Monitoring úředních desek
 
-Kontrola: 2026-12-06T15:26+01:00
+Kontrola: 2026-12-07T18:01+01:00
 
 Režim: porovnání s předchozí kontrolou
 AI: gemini; volání v tomto běhu: 0.
 
 ## Stav zdrojů
 
-- Chotyně: ok; položek: 63; k analýze/kontrole: 15; 
+- Chotyně: ok; položek: 64; k analýze/kontrole: 16; 
 
 Výpadek zdroje nebo neúplná analýza neznamenají, že nejsou změny.
 
@@ -55,6 +55,8 @@ Výpadek zdroje nebo neúplná analýza neznamenají, že nejsou změny.
   - [Původní příloha](https://www.chotyne.cz/e_download.php?file=/data/uredni_deska/obsah746_2.pdf&original=Rozpo%C4%8Det%20obce%20Chotyn%C4%9B%20na%20rok%202026%20-N%C3%81VRH.pdf)
 - [Veřejná vyhláška - oznámení o zveřejnění návrhu 4. zprávy o uplatňování územního plánu Chotyně za období 11/2021 - 11/2025](https://www.chotyne.cz/urad/uredni-deska-1/verejna-vyhlaska-oznameni-o-zverejneni-navrhu-4-zpravy-o-uplatnovani-uzemniho-planu-chotyne-za-obdobi-11-2021-11-2025-1384.html?show=1&kshow=4): Čeká na AI: není nastaven AI_API_KEY.
   - [Původní příloha](https://www.chotyne.cz/e_download.php?file=/data/uredni_deska/obsah745_1.pdf&original=img20260121_16441180.pdf)
+- [Veřejné zasedání obecního zastupitelstva](https://www.chotyne.cz/urad/uredni-deska-1/verejne-zasedani-obecniho-zastupitelstva-1440.html?kshow=4): Čeká na AI: není nastaven AI_API_KEY.
+  - [Původní příloha](https://www.chotyne.cz/e_download.php?file=/data/uredni_deska/obsah800_1.pdf&original=plak%C3%A1t%20VZ%2017.12.2026.pdf)
 
 ## Přehled známých relevantních dokumentů
 
