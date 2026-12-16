@@ -1,13 +1,13 @@
 # Monitoring úředních desek
 
-Kontrola: 2026-12-14T23:41+01:00
+Kontrola: 2026-12-16T02:13+01:00
 
 Režim: porovnání s předchozí kontrolou
 AI: gemini; volání v tomto běhu: 0.
 
 ## Stav zdrojů
 
-- Chotyně: ok; položek: 65; k analýze/kontrole: 16; 
+- Chotyně: ok; položek: 66; k analýze/kontrole: 17; 
 
 Výpadek zdroje nebo neúplná analýza neznamenají, že nejsou změny.
 
@@ -57,6 +57,8 @@ Výpadek zdroje nebo neúplná analýza neznamenají, že nejsou změny.
   - [Původní příloha](https://www.chotyne.cz/e_download.php?file=/data/uredni_deska/obsah745_1.pdf&original=img20260121_16441180.pdf)
 - [Veřejné zasedání obecního zastupitelstva](https://www.chotyne.cz/urad/uredni-deska-1/verejne-zasedani-obecniho-zastupitelstva-1440.html?kshow=4): Čeká na AI: není nastaven AI_API_KEY.
   - [Původní příloha](https://www.chotyne.cz/e_download.php?file=/data/uredni_deska/obsah800_1.pdf&original=plak%C3%A1t%20VZ%2017.12.2026.pdf)
+- [Veřejná vyhláška - oznámení veřejného projednání návrhu změny č.3 územního plánu Chotyně](https://www.chotyne.cz/urad/uredni-deska-1/verejna-vyhlaska-oznameni-verejneho-projednani-navrhu-zmeny-c3-uzemniho-planu-chotyne-1442.html?kshow=4): Čeká na AI: není nastaven AI_API_KEY.
+  - [Původní příloha](https://www.chotyne.cz/e_download.php?file=/data/uredni_deska/obsah802_1.pdf&original=Ve%C5%99ejn%C3%A1%20vyhl%C3%A1%C5%A1ka%20-%20ozn%C3%A1men%C3%AD%20ve%C5%99ejn%C3%A9ho%20projedn%C3%A1n%C3%AD%20n%C3%A1vrhu%20zm%C4%9Bny%20%C4%8D.3%20%C3%9AP%20Chotyn%C4%9B.pdf)
 
 ## Přehled známých relevantních dokumentů
 
