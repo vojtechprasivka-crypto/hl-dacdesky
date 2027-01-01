@@ -1,13 +1,13 @@
 # Monitoring úředních desek
 
-Kontrola: 2026-12-31T14:08+01:00
+Kontrola: 2027-01-01T14:41+01:00
 
 Režim: porovnání s předchozí kontrolou
 AI: gemini; volání v tomto běhu: 0.
 
 ## Stav zdrojů
 
-- Chotyně: ok; položek: 66; k analýze/kontrole: 17; 
+- Chotyně: ok; položek: 65; k analýze/kontrole: 16; 
 
 Výpadek zdroje nebo neúplná analýza neznamenají, že nejsou změny.
 
