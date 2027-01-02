@@ -1,6 +1,6 @@
 # Monitoring úředních desek
 
-Kontrola: 2027-01-01T14:41+01:00
+Kontrola: 2027-01-02T13:15+01:00
 
 Režim: porovnání s předchozí kontrolou
 AI: gemini; volání v tomto běhu: 0.
